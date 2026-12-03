@@ -48,11 +48,10 @@
   .links li:nth-child(4n) a { --hc:var(--c4); } .links li:nth-child(4n+1) a { --hc:var(--c1); }
   .links .nm { display:flex; align-items:center; gap:14px; }
   .links .nm svg { width:20px; height:20px; fill:currentColor; flex:none; }
-  .links .act { font-size:10px; letter-spacing:.26em; padding:4px 9px; border-radius:99px; border:1px solid var(--line); color:var(--dim); text-transform:uppercase; transition:all .2s; }
+  .links .act { font-size:10px; letter-spacing:.26em; padding:4px 9px; border-radius:99px; border:1px solid rgba(244,241,234,.3); background:rgba(244,241,234,.16); color:var(--fg); text-transform:uppercase; transition:all .2s; }
   .links a:hover .act { background:var(--hc); border-color:var(--hc); color:#0E0C0A; }
   .links li.main a { background:rgba(244,241,234,.24); font-weight:400; border-color:rgba(244,241,234,.45); }
-  .links li.main .act { background:var(--c1); border-color:var(--c1); color:#fff; }
-  .links li.buy .act { background:var(--c1); border-color:var(--c1); color:#fff; }
+  .links li.main .act, .links li.buy .act { background:var(--c1); border-color:var(--c1); color:#fff; }
   .links li.main a:hover { background:rgba(244,241,234,.32); }
   .tl, .cr { width:var(--w); }
   .tl, .cr { background:rgba(14,12,10,.55); border:1px solid var(--line); border-radius:10px; padding:20px 22px;
