@@ -80,7 +80,7 @@
     <p><span>Debut album</span> · <span>04.12.2026</span> · <span>1L01 RECORDS</span></p>
   </header>
 
-  <!-- Enllaços: omplir la URL de cada plataforma. Les que quedin buides no es mostren. -->
+  <!-- Enllaços: omplir la URL de cada plataforma. Les buides es veuen però no són clicables. -->
   <ul class="links" id="listen">
     <li class="main"><a data-p="bandcamp"   href="" target="_blank" rel="noopener"><span class="nm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg>Bandcamp</span><span class="act">Play</span></a></li>
     <li><a data-p="tidal"      href="" target="_blank" rel="noopener"><span class="nm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.012 3.992L8.008 7.996 4.004 3.992 0 7.996 4.004 12l4.004-4.004L12.012 12l-4.004 4.004 4.004 4.004 4.004-4.004L12.012 12l4.004-4.004-4.004-4.004zM16.042 7.996l3.979-3.979L24 7.996l-3.979 3.979z"/></svg>Tidal</span><span class="act">Play</span></a></li>
@@ -117,8 +117,9 @@
   </footer>
 
   <script>
+    // Botons sense URL: visibles però no clicables (provisional fins al 4/12)
     document.querySelectorAll('.links a').forEach(function(a){
-      if(!a.getAttribute('href')) a.parentNode.style.display='none';
+      if(!a.getAttribute('href')){ a.removeAttribute('href'); a.removeAttribute('target'); a.style.pointerEvents='none'; }
     });
   </script>
 </body>
