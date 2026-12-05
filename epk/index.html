@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>1LDU — Electronic Press Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0E0C0A; --dark: #161310; --text: #F0EDE6;
+  --muted: rgba(240,237,230,0.82); --border: rgba(240,237,230,0.12);
+  --accent: #4A6741; --accent-text: #8AAA7E;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Mono', monospace; font-weight: 400; background: var(--bg); color: var(--text); line-height: 1.6; }
+a { color: inherit; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+header { padding: 72px 0 48px; border-bottom: 1px solid var(--border); }
+.logo { font-size: clamp(2.6rem, 8vw, 4rem); font-weight: 300; letter-spacing: 0.08em; line-height: 1; }
+.logo span { color: var(--accent); font-weight: 400; }
+.kicker { margin-top: 14px; font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.contact { margin-top: 24px; font-size: 0.95rem; }
+.contact a { color: var(--accent-text); text-decoration: none; border-bottom: 1px solid var(--accent-text); }
+nav.toc { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+nav.toc a { color: var(--muted); text-decoration: none; }
+nav.toc a:hover { color: var(--text); }
+section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+h2 { font-size: 0.85rem; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 28px; }
+h3 { font-size: 0.8rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin: 32px 0 12px; }
+p { font-size: 1rem; line-height: 1.75; }
+p + p { margin-top: 1em; }
+.prose p { font-weight: 300; }
+.textblock { position: relative; background: var(--dark); border: 1px solid var(--border); padding: 24px 24px 20px; }
+.copy { margin-top: 16px; background: none; border: 1px solid var(--accent-text); color: var(--accent-text); font: inherit; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 8px 16px; cursor: pointer; }
+.copy:hover { background: var(--accent-text); color: var(--bg); }
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.photos a { display: block; text-decoration: none; }
+.photos img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border: 1px solid var(--border); }
+.photos span { display: block; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--muted); margin-top: 6px; }
+.note { font-size: 0.85rem; color: var(--muted); margin-top: 16px; }
+.release { display: grid; grid-template-columns: 240px 1fr; gap: 32px; align-items: start; }
+.release img { width: 100%; display: block; border: 1px solid var(--border); }
+ol.tracks { list-style: none; counter-reset: t; font-size: 0.95rem; }
+ol.tracks li { counter-increment: t; padding: 4px 0; }
+ol.tracks li::before { content: counter(t, decimal-leading-zero) "  "; color: var(--muted); }
+dl.meta { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; font-size: 0.9rem; margin-top: 20px; }
+dl.meta dt { color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+.links a { text-decoration: none; border: 1px solid var(--border); padding: 10px 16px; font-size: 0.85rem; letter-spacing: 0.08em; }
+.links a:hover { border-color: var(--accent-text); color: var(--accent-text); }
+.links .lab { color: var(--muted); margin-right: 6px; }
+footer { padding: 40px 0 64px; font-size: 0.8rem; letter-spacing: 0.12em; color: var(--muted); }
+@media (max-width: 700px) {
+  .photos { grid-template-columns: repeat(2, 1fr); }
+  .release { grid-template-columns: 1fr; }
+  .release img { max-width: 280px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">1L<span>D</span>U</div>
+  <p class="kicker">Electronic Press Kit · Live set &amp; P0LYPH0N</p>
+  <p class="contact">Press &amp; booking · <a href="mailto:1ldubooking@gmail.com">1ldubooking@gmail.com</a></p>
+  <nav class="toc">
+    <a href="#bio">Bio</a><a href="#photos">Photos</a><a href="#album">P0LYPH0N</a><a href="#live">Live</a><a href="#links">Links</a><a href="#download">Download all</a>
+  </nav>
+</header>
+
+<section id="bio">
+  <h2>Bio</h2>
+  <h3 style="margin-top:0">Long</h3>
+  <div class="textblock prose">
+    <div id="bio-long">
+      <p>1LDU is the live electronic project of Ildefons Alonso Valls, a Barcelona drummer, pianist and composer who plays machines the way he plays an instrument. Every set is improvised and played solo on hardware, with no laptop, moving between ambient, IDM and the dancefloor. The pieces become one continuous set that follows the room, the hour and the crowd. Hand-played melodies ride over looping basslines, and rhythms of different lengths slip past each other over a steady pulse, half dancing, half dreaming.</p>
+      <p>1LDU has played across India, Germany, Catalonia and the south of France, including Road to Lollapalooza in Goa, Sameheads in Berlin, Stubnitz in Hamburg and La Mercè in Barcelona. The debut album P0LYPH0N, seven tracks each played live from start to finish, was released on 1L01 RECORDS in December 2026.</p>
+      <p>Ildefons is the longtime drummer of El Petit de Cal Eril, a mainstay of Catalan independent pop, and one half of Valentina &amp; The Electric Post. He trained in classical piano at ESMUC and in jazz drumming and composition at the Royal Academy of Music in London, and has long been drawn to the Carnatic rhythms of South India.</p>
+    </div>
+    <button class="copy" data-copy="bio-long">Copy</button>
+  </div>
+  <h3>Short</h3>
+  <div class="textblock prose">
+    <div id="bio-short"><p>Improvised live electronics. Polyrhythmic IDM for the dancefloor.</p></div>
+    <button class="copy" data-copy="bio-short">Copy</button>
+  </div>
+</section>
+
+<section id="photos">
+  <h2>Press photos</h2>
+  <div class="photos">
+    <a href="https://drive.google.com/file/d/1uvvvCyq4N6fG8ApXwdXcxPC2wD4Cc6lp/view" target="_blank" rel="noopener"><img src="../img/epk-photo-01.jpg" alt="1LDU press photo 01" loading="lazy"><span>01 · portrait · vertical ↓</span></a>
+    <a href="https://drive.google.com/file/d/1zJZem7mrXxlE9R-FxRjfNUm1OjdauoHx/view" target="_blank" rel="noopener"><img src="../img/epk-photo-02.jpg" alt="1LDU press photo 02" loading="lazy"><span>02 · portrait · horizontal ↓</span></a>
+    <a href="https://drive.google.com/file/d/1gE7ZdTU9IuvVb4_4uaN4s5HJkXbBfuq0/view" target="_blank" rel="noopener"><img src="../img/epk-photo-03.jpg" alt="1LDU press photo 03" loading="lazy"><span>03 · live · vertical ↓</span></a>
+    <a href="https://drive.google.com/file/d/18vdhLT--wNoMFW1XMtpS2G6grYEzJnUm/view" target="_blank" rel="noopener"><img src="../img/epk-photo-04.jpg" alt="1LDU press photo 04" loading="lazy"><span>04 · detail · horizontal ↓</span></a>
+    <a href="https://drive.google.com/file/d/1NHPDwHUuXYL-z5V1SDcndS0C4Bx4hI3v/view" target="_blank" rel="noopener"><img src="../img/epk-photo-05.jpg" alt="1LDU press photo 05" loading="lazy"><span>05 · portrait · horizontal ↓</span></a>
+    <a href="https://drive.google.com/file/d/1daPkp_YMUxsuXGXTajN9RN43U5WBNtx6/view" target="_blank" rel="noopener"><img src="../img/epk-photo-06.jpg" alt="1LDU press photo 06" loading="lazy"><span>06 · full body · vertical ↓</span></a>
+  </div>
+  <p class="note">High-resolution files. All photos by Clarisa Esevich. Credit required.</p>
+</section>
+
+<section id="album">
+  <h2>P0LYPH0N · debut album</h2>
+  <div class="release">
+    <a href="../p0lyph0n/"><img src="../img/cover-p0lyph0n.jpg" alt="1LDU — P0LYPH0N cover" loading="lazy"></a>
+    <div>
+      <ol class="tracks">
+        <li>0VERTURE</li><li>UNDERWATER H0USE</li><li>A W1SP 0F HAPP1NESS</li><li>CADENZA</li><li>N0T0D0L1ST</li><li>HAPPY ARP</li><li>F1NALE</li>
+      </ol>
+      <dl class="meta">
+        <dt>Label</dt><dd>1L01 RECORDS (1L01-002) · digital</dd>
+        <dt>Released</dt><dd>4 December 2026</dd>
+        <dt>Double single</dt><dd>0VERTURE/F1NALE (1L01-001) · 20 November 2026</dd>
+        <dt>Mastering</dt><dd>Tim Xavier, Manmade Mastering, Berlin</dd>
+        <dt>Artwork</dt><dd>Lisandro Márquez</dd>
+        <dt>Photography</dt><dd>Clarisa Esevich</dd>
+      </dl>
+      <div class="links" style="margin-top:24px">
+        <a href="../p0lyph0n/">Listen to P0LYPH0N ↗</a>
+        <a href="https://drive.google.com/drive/folders/1ROBzkojUIH1y8hiorgbKE37ch06uVFZG" target="_blank" rel="noopener">Press release · EN · ES · CA ↗</a>
+        <a href="https://drive.google.com/drive/folders/1LjGP8sTB9uS1wwo76CLsnhgO84RxnLVW" target="_blank" rel="noopener">Artwork ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="live">
+  <h2>Live set</h2>
+  <div class="prose">
+    <p>Every set is improvised: 45 to 75 minutes of unbroken melodic electronic music, played solo on a rig with no laptop that travels as hand luggage. It moves between ambient, IDM and the dancefloor, following the room, the hour and the crowd.</p>
+  </div>
+  <h3>Watch</h3>
+  <div class="links">
+    <a href="https://youtu.be/eS9cgIvwa0Q" target="_blank" rel="noopener"><span class="lab">Live</span>La Mercè 2025, Barcelona ↗</a>
+    <a href="https://www.youtube.com/watch?v=sLiNu6kRV0M" target="_blank" rel="noopener"><span class="lab">Live</span>Sameheads Radio, Berlin ↗</a>
+  </div>
+  <h3>Booking dossier</h3>
+  <div class="links">
+    <a href="https://drive.google.com/file/d/1XXD1v-K20Um9klcp8qqVwECMOQx-8-5F/view" target="_blank" rel="noopener">EN ↓</a>
+    <a href="https://drive.google.com/file/d/18SyXe75f4UzseP118cU1aWbEgKka-BZp/view" target="_blank" rel="noopener">CA ↓</a>
+    <a href="https://drive.google.com/file/d/1hCDkOItaVMCpKMNBOtnY9vaGRAQxKBwv/view" target="_blank" rel="noopener">ES ↓</a>
+    <a href="https://drive.google.com/file/d/1vpwYGMvIsA8g_duQEk-IL6lPlG3wad81/view" target="_blank" rel="noopener">FR ↓</a>
+    <a href="https://drive.google.com/file/d/1EoKc53CPgk8dTsT5vPSNzz1Ybp9sxwQc/view" target="_blank" rel="noopener">IT ↓</a>
+  </div>
+  <h3>Technical rider &amp; stage plot</h3>
+  <div class="links">
+    <a href="https://drive.google.com/file/d/11cYF0xqIA-HswTXf8Y4d8HtuaH9sw_b9/view" target="_blank" rel="noopener">Rider EN ↓</a>
+    <a href="https://drive.google.com/file/d/1TNeanRoCH6i_d2EmNkYbOpfoZ6w5Q7dU/view" target="_blank" rel="noopener">CA ↓</a>
+    <a href="https://drive.google.com/file/d/1BtpMAK0axiqQ6uysu-DANPzIvjWMMFkb/view" target="_blank" rel="noopener">ES ↓</a>
+    <a href="https://drive.google.com/file/d/1V9bydfLr1sKuctoqhIV5bAI0jStXJ7AG/view" target="_blank" rel="noopener">FR ↓</a>
+    <a href="https://drive.google.com/file/d/1iPpBIWR_QNvPCCL4ad44uKC1-2EBkYMI/view" target="_blank" rel="noopener">IT ↓</a>
+    <a href="https://drive.google.com/file/d/1LThJGgTQRjzMXlpZ-xXliTG7lMUOU_Lj/view" target="_blank" rel="noopener">Stage plot ↓</a>
+  </div>
+</section>
+
+<section id="links">
+  <h2>Links</h2>
+  <div class="links">
+    <a href="https://ildefonsalonso.com/">ildefonsalonso.com</a>
+    <a href="https://www.instagram.com/1ldulive" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://soundcloud.com/1ldu" target="_blank" rel="noopener">SoundCloud</a>
+    <a href="https://www.youtube.com/@1ldulive" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://1ldu.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+  </div>
+</section>
+
+<section id="download" style="border-bottom:0">
+  <h2>Download all</h2>
+  <div class="links">
+    <a href="https://drive.google.com/drive/folders/153evrTgQMSnYPmH856W_n4HNMmUUFEjy" target="_blank" rel="noopener">Press kit · P0LYPH0N ↗</a>
+    <a href="https://drive.google.com/drive/folders/14TFu-15CCA30FniyCafNzn2tx8UtQWfS" target="_blank" rel="noopener">Booking pack · live set ↗</a>
+  </div>
+</section>
+
+<footer>© 1LDU · 1L01 RECORDS</footer>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = Array.from(document.getElementById(b.dataset.copy).querySelectorAll('p')).map(function (p) { return p.innerText; }).join('\n\n');
+    try { navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); }); } catch (e) {}
+  });
+});
+</script>
+</body>
+</html>
